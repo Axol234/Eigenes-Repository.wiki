@@ -1,1 +1,1 @@
-Welcome to the Eigenes-Repository wiki!
+In meinem eigenen Repository sind nochmals mein Use Case Diagramm, das Sequenzdiagramm und meine Reviews (intern und extern) zu finden.
